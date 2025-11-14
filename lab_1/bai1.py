@@ -1,0 +1,7 @@
+st = input("Enter your string: ")
+st_upper = st.upper()
+print(f"st_upper = {st_upper}")
+st_lower = st.lower()
+print(f"st_lower = {st_lower}")
+st_title = st.title()
+print(f"st_title = {st_title}")
